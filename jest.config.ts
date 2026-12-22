@@ -7,6 +7,7 @@ const config: Config = {
     '^.+\\.ts$': 'ts-jest',
   },
   testMatch: ['**/src/**/*.test.ts'],
+  testPathIgnorePatterns: ['/node_modules/', '/.stryker-tmp/'],
 
   collectCoverage: true,
   coverageDirectory: 'coverage',

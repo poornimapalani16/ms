@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "mutate": ["src/index.ts"],
+  "packageManager": "pnpm",
+  "reporters": ["html", "json", "clear-text", "progress"],
+  "testRunner": "jest",
+  "plugins": ["@stryker-mutator/jest-runner"],
+  "timeoutMS": 60000
+}
